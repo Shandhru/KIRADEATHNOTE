@@ -10,7 +10,9 @@ public class Array_Test {
 		
 		    System.out.println(a[j]);
 		}
-
+		for (int i = 0; i<a.length; i++) {
+			System.out.println(a[i]);
+		}
 		}
 	}
 
