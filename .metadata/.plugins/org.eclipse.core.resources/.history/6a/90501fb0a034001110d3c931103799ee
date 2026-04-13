@@ -1,0 +1,25 @@
+package com.runner;
+
+import java.io.IOException;
+
+import org.openqa.selenium.support.PageFactory;
+import org.openqa.selenium.support.PageFactoryFinder;
+
+import com.base.Base_Class_Test;
+import com.pageobjectmanager.PageObjectManager;
+
+public class Test_Class extends Base_Class_Test{
+
+	public static void main(String[] args) throws IOException, InterruptedException{
+		launchBrowser(PageObjectManager.getPageObjectManager().getFileReader().getDataPeoperty("browser"));
+		launchUrl(PageObjectManager.getPageObjectManager().getFileReader().getDataPeoperty("url"));
+		PageObjectManager.getPageObjectManager().getLoginPage().validLoginPage();
+		PageObjectManager.getPageObjectManager().getSearchPage().validSearchPage();
+		PageObjectManager.getPageObjectManager().getAddToCard_Page().validAddToCard();
+		PageObjectManager.getPageObjectManager().getPlaceOrder_Page().validPlaceOrder();
+		
+		browserTermination();
+		
+	}
+
+}

@@ -1,0 +1,12 @@
+package com.pageobjectmodel;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+
+public class AddToCard_Page {
+
+	@FindBy (id = cart_id)
+     private WebElement cart;
+     
+     
+}

@@ -1,0 +1,20 @@
+package com.cz;
+
+public class IPD_Day2_Test {
+
+		static void method1() {
+			System.out.println(7+9);
+			System.out.println(9-8);
+			System.out.println("9+0");
+			System.out.println('b');
+		}
+			
+	
+	
+	
+	public static void main(String[] args) {
+		
+		method1();
+	}
+
+}

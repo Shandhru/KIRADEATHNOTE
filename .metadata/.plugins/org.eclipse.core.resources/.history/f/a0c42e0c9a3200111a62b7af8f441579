@@ -1,0 +1,14 @@
+package com.test;
+
+import com.base.Base_Class_Test;
+
+public class Test_Class extends Base_Class_Test{
+
+	public static void main(String[] args) {
+		launchBrowser("chrome");
+		launchUrl("https://www.demoblaze.com");
+		pageTitle("title");
+		currentUrl("url");
+	}
+
+}

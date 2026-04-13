@@ -1,0 +1,36 @@
+package com.utility;
+
+import java.io.File;
+
+import org.apache.poi.ss.usermodel.Cell;
+import org.apache.poi.ss.usermodel.DataFormatter;
+import org.apache.poi.ss.usermodel.Row;
+import org.apache.poi.ss.usermodel.Sheet;
+import org.apache.poi.ss.usermodel.Workbook;
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+import org.junit.Assert;
+
+
+public class ReadExcelData {
+	
+	public static void getParicularData() {
+		try {
+		File file = new File("D:\\JAVA EMC toturial\\IPT Java\\DataDriven_IPT.xlsx");
+		Workbook book = new XSSFWorkbook(file);
+		Sheet sheet=book.getSheet("Sheet1");
+		Row row = sheet.getRow(3);
+		Cell cell=row.getCell(1);
+		
+//DATAFORMATTER-->It 's helps to convert the datatype
+		DataFormatter dataFormat = new DataFormatter();
+		String data=cell.getStringCellValue();
+		System.out.println(data);
+		}catch (Exception e) {
+			e.printStackTrace();
+			Assert.fail("ERROR: OCCURED DURING READING EXCEL FILE");
+		}
+	}
+	public static void main(String[] args) {
+		getParicularData();
+	}
+}

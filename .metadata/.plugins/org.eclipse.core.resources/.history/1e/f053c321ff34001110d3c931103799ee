@@ -1,0 +1,31 @@
+package com.runner;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import com.base.Base_Class_Test;
+import com.utility.ReadExcelData;
+
+public class TestRunner2 extends Base_Class_Test {
+	
+		public static void main(String[] args)  {
+			
+			launchBrowser("chrome");
+			launchUrl("https://www.youtube.com/");
+			
+			String username = ReadExcelData.getParicularData(6, 0);
+			driver.findElement(By.name("search")).sendKeys("username");
+			
+			
+//			
+//			String username = ReadExcelData.getParicularData(6, 0);
+//			driver.findElement(By.name("email")).sendKeys("username");
+			
+			
+//			String password =ReadExcelData.getParicularData(2, 1);
+//			driver.findElement(By.name("pass")).sendKeys(password);
+//			
+			
+		}
+}

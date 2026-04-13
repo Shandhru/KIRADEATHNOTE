@@ -1,0 +1,13 @@
+package com.pageobjectmanager;
+
+import com.interfaceelement.LoginPage_Interface_Elements;
+import com.pageobjectmodel.Login_Page;
+import com.utility.FileReaderManager;
+
+public class PageObjectManager {
+	private FileReaderManager fileReader;
+	private static PageObjectManager pageobjectManager;
+	private Login_Page loginPage;
+	private SearchPage searchPage;
+
+}

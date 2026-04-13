@@ -1,0 +1,6 @@
+package com.interfaceelement;
+
+public interface SearchPageInterface {
+	
+	String 
+}

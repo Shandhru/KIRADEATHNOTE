@@ -1,0 +1,33 @@
+package com.pageobjectmodel;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+import com.base.Base_Class_Test;
+import com.interfaceelement.LoginPage_Interface_Elements;
+import com.pageobjectmanager.PageObject_Manager;
+
+public class Login_Page extends Base_Class_Test implements LoginPage_Interface_Elements{
+
+	@FindBy(xpath =Login_xpath)
+	private WebElement login;
+	
+	@FindBy (id = username_id)
+	private WebElement username;
+	
+	@FindBy(css = password_css)
+	private WebElement password;
+	
+	@FindBy(xpath= signin_xpath)
+	private WebElement sigin;
+	
+	@FindBy(id = title_id)
+	private WebElement title;
+	
+	public Login_Page() {
+		PageFactory.initElements(driver, this);
+	}
+	Login_Page
+}
+

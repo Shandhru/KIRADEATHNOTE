@@ -1,0 +1,21 @@
+package com.cz;
+
+public class IPD_Day2_Test {
+
+		static void method1() throws InterruptedException {
+			System.out.println(7+9);
+			System.out.println(9-8);
+			Thread.sleep(2000);
+			System.out.println("9+0");
+			System.out.println('b');
+		}
+			
+	
+	
+	
+	public static void main(String[] args) {
+		
+		method1();
+	}
+
+}

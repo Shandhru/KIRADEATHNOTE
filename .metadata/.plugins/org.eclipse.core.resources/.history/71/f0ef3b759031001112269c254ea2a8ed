@@ -1,0 +1,33 @@
+package com.base;
+
+import org.junit.Assert;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+
+public class Base_Class_Test {
+
+//	LaunchBrowser by using try,if,else if and catch
+	public static WebDriver driver;
+//in here i removed void then add"WebDriver". if no 'void' then need to give 'return' value(driver) 
+		
+	protected static void launchBrowser(String browserName) {
+		try {
+			if (browserName.equalsIgnoreCase("chrome")) {
+				driver = new ChromeDriver();
+			}else if(browserName.equalsIgnoreCase("edge") ) {
+				driver = new EdgeDriver();
+			}else if(browserName.equalsIgnoreCase("firefox")) {
+				driver = new FirefoxDriver();
+			}
+	  } catch (Exception e) {
+		  Assert.fail("ERROR : OCCURE DURING BROWSER LAUNCH");
+		  driver.manage().window().maximize();
+		  
+		}
+	}
+
+}
+

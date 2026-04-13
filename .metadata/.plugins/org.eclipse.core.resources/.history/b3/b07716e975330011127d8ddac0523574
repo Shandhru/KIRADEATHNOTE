@@ -1,0 +1,19 @@
+package com.interfaceelement;
+
+public interface PlaceOrder_Interface {
+	
+
+	String NameOfConsumer_id="name";
+	
+	String NameOfCountry_id="country";
+	
+	String NameOfCity_id="city";
+	
+	String CreditCardID_id="card";
+	
+	String MonthOfPurchase_id="month";
+	
+	String YearOfPurchase_id="year";
+	
+	String PurchaseButton_xpath="//button[text()='Purchase']";
+}

@@ -1,0 +1,38 @@
+package com.pageobjectmodel;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+
+import com.base.Base_Class_Test;
+import com.interfaceelement.PlaceOrder_Interface;
+
+public class PlaceOrder_Page extends Base_Class_Test implements PlaceOrder_Interface {
+	@FindBy(id=name_id)
+	private WebElement name;
+	
+	@FindBy(id=country_id)
+	private WebElement country;
+	
+	@FindBy(id=city_id)
+	private WebElement city;
+	
+	@FindBy(id=creditcard_id)
+	private WebElement creditcard;
+	
+	@FindBy(id=month_id)
+	private WebElement month;
+	
+	@FindBy(id=year_id)
+	private WebElement year;
+	
+	@FindBy (xpath=purchase_xpath)
+	private WebElement purchase;
+	
+	public PlaceOrder_Page() {
+		
+	}
+	
+	
+	
+
+}

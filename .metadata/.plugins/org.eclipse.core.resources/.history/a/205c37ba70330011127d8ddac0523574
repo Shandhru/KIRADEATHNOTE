@@ -1,0 +1,19 @@
+# Application Browser
+browser=chrome
+# APPLICATION URL
+url=https://www.demoblaze.com/
+# APPLICATION USERNAME AND PASSWORD
+username=test.vidyasara
+password=test@123
+# SHIPPING DETAILS
+name=Sivaji
+# NAME OF COUNTRY
+country=India
+# NAME OF CITY
+city=Mysore
+# CREDIT CARD ID
+creditcard=87932732
+# EXPIRY MONTH OF CREDIT CARD
+month=02
+# EXPIRY YEAR OF CREDIT CARD
+year=2029

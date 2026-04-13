@@ -1,0 +1,24 @@
+package com.cz;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class IPT_Day1_Test {
+
+	public void method() {
+		String[] heroArray = {"Ram","Sam","Som","Tom","Zam"};
+		List<String> heroList = new ArrayList<String>();
+			for (int i=0; 1< heroArray.length; i++) {
+				heroList.add(heroArray[i]);
+				  System.out.println(heroList);
+
+			}
+	}
+	
+	public static void main(String[] args) {
+ IPT_Day1_Test m = new IPT_Day1_Test();
+ 
+ m.method();
+	}
+
+}

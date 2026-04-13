@@ -1,0 +1,40 @@
+package com.pageobjectmodel;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+import com.base.Base_Class_Test;
+import com.interfaceelement.SearchPageInterface;
+
+public class SearchPage extends Base_Class_Test implements SearchPageInterface{
+	
+//String Laptops_xpath = "//a[text()='Laptops']";
+//	
+//	String LaptopModel_xpath ="//*[@id='tbodyid']/div[2]/div/div/h4/a";
+//	
+//	String AddtoCart_xpath ="//a[text()='Add to cart']";
+
+	@FindBy (xpath = Laptops_xpath)
+	private WebElement laptops;
+	
+	@FindBy(xpath = LaptopModel_xpath)
+	private WebElement laptopModel;
+	
+	@FindBy (xpath = AddtoCart_xpath)
+	private WebElement addToCart;
+	
+	public SearchPage() {
+			PageFactory.initElements(driver, this);
+	}
+	public void validSearchPage() {
+		implicitWait(30);
+		clickOnElement(laptops);
+		
+		implicitWait(30);
+		clickOnElement(laptopModel);
+		
+		implicitWait(30);
+		clickOnElement(addToCart);
+	}
+}

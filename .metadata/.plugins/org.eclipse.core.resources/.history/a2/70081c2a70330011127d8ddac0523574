@@ -1,0 +1,7 @@
+# Application Browser
+browser=chrome
+# APPLICATION URL
+url=https://www.demoblaze.com/
+# APPLICATION USERNAME AND PASSWORD
+username=test.sevaji
+password=testRun@007

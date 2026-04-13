@@ -1,0 +1,66 @@
+package com.demo;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Day3_Xpath_Test {
+	
+	public static WebDriver driver;
+	  static int minimum;
+	  static List<Integer> amazonList= new ArrayList<>();
+	  
+	  public static void broswerlaunch() {
+		  driver= new ChromeDriver();
+		  driver.get("https://www.amazon.in/");
+		  driver.manage().window().maximize();
+
+	}
+	  //step 2: Extract all prices
+	  public static void getAllPrice() {
+	//Locate all elements with strike-through prices
+		  List<WebElement> priceDeals = driver.findElements(By.xpath("//span[@class='a-price-whole']"));
+		  
+		  for (WebElement price : priceDeals) {
+			  String getPrice = price.getText();
+			  System.out.println(getPrice+"Today's deal Prices: ");
+			  //Remove "Rs." Replace with" " 
+			  getPrice.replaceAll("Rs.", "");
+			  int parseInt = Integer.parseInt(getPrice);
+			 amazonList.add(parseInt);			
+		}
+		  System.out.println(" -AmazonList"+amazonList);
+	}
+	  
+	  // Step.3 : Find Minimum Price
+	  public static void getMinimum()  {
+	 minimum = Collections.min(amazonList); //Finds Smallest value
+	 System.out.println("Minimum Price is Rs: "+minimum);
+	}
+	  
+	  // Step-4: Close Browser;
+	  static void closeBrowser() {
+		  driver.quit();
+	  }
+	public static void main(String[] args) {
+		
+		broswerlaunch();
+		getAllPrice();
+		getMinimum();
+		closeBrowser();
+	}
+}
+	
+	
+	
+    	 
+		
+
+	
+
+
